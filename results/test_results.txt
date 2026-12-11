@@ -1,0 +1,25 @@
+# Test run: 2026-12-09 13:49  (Apple clang version 17.0.0 (clang-1700.3.19.1))
+## make test (-O2)
+[1] hand-worked examples
+[2] boundary / edge cases
+[3] adversarial inputs
+[4] randomised cross-validation vs oracle
+    315 random strings checked
+[5] queries and overlap counting
+    2000 random queries checked
+
+RESULT: 4847 checks passed, 0 failed
+
+## UndefinedBehaviorSanitizer build (-O1 -fsanitize=undefined -fno-sanitize-recover=all)
+[1] hand-worked examples
+[2] boundary / edge cases
+[3] adversarial inputs
+[4] randomised cross-validation vs oracle
+    315 random strings checked
+[5] queries and overlap counting
+    2000 random queries checked
+
+RESULT: 4847 checks passed, 0 failed
+ubsan exit code: 0
+
+## AddressSanitizer: not run - the ASan runtime hangs in __asan::InitializeShadowMemory before main() on this macOS/clang (tool incompatibility).

@@ -1,0 +1,141 @@
+generating datasets ...
+E1 scaling ...
+  natural   baseline n=    1000       0.27 ms  repeats=15
+  natural   baseline n=    2000       0.60 ms  repeats=38
+  natural   baseline n=    5000       2.11 ms  repeats=187
+  natural   baseline n=   10000      86.88 ms  repeats=498
+  natural   baseline n=   20000     192.02 ms  repeats=1266
+  natural   baseline n=   50000     486.27 ms  repeats=4167
+  natural   baseline n=  100000    1257.86 ms  repeats=9818
+  natural   baseline n=  200000    3215.10 ms  repeats=22732
+  natural   baseline n=  500000   14747.17 ms  repeats=68545
+  natural   baseline n= 1000000 TIMEOUT
+  natural   sa-naive n=    1000       0.07 ms  repeats=15
+  natural   sa-naive n=    2000       0.25 ms  repeats=38
+  natural   sa-naive n=    5000       0.43 ms  repeats=187
+  natural   sa-naive n=   10000       0.92 ms  repeats=498
+  natural   sa-naive n=   20000       1.91 ms  repeats=1266
+  natural   sa-naive n=   50000       5.36 ms  repeats=4167
+  natural   sa-naive n=  100000      11.55 ms  repeats=9818
+  natural   sa-naive n=  200000      25.36 ms  repeats=22732
+  natural   sa-naive n=  500000      69.51 ms  repeats=68545
+  natural   sa-naive n= 1000000     157.49 ms  repeats=154054
+  natural   sa       n=    1000       0.03 ms  repeats=15
+  natural   sa       n=    2000       0.06 ms  repeats=38
+  natural   sa       n=    5000       0.14 ms  repeats=187
+  natural   sa       n=   10000       0.36 ms  repeats=498
+  natural   sa       n=   20000       0.81 ms  repeats=1266
+  natural   sa       n=   50000       2.35 ms  repeats=4167
+  natural   sa       n=  100000       5.55 ms  repeats=9818
+  natural   sa       n=  200000      11.87 ms  repeats=22732
+  natural   sa       n=  500000      32.25 ms  repeats=68545
+  natural   sa       n= 1000000      79.02 ms  repeats=154054
+  random    baseline n=    1000       0.03 ms  repeats=0
+  random    baseline n=    2000       0.07 ms  repeats=0
+  random    baseline n=    5000       0.17 ms  repeats=0
+  random    baseline n=   10000       0.35 ms  repeats=0
+  random    baseline n=   20000       0.71 ms  repeats=0
+  random    baseline n=   50000       1.84 ms  repeats=0
+  random    baseline n=  100000       3.74 ms  repeats=0
+  random    baseline n=  200000       8.18 ms  repeats=0
+  random    baseline n=  500000      38.11 ms  repeats=0
+  random    baseline n= 1000000     106.03 ms  repeats=0
+  random    sa-naive n=    1000       0.07 ms  repeats=0
+  random    sa-naive n=    2000       0.14 ms  repeats=0
+  random    sa-naive n=    5000       0.39 ms  repeats=0
+  random    sa-naive n=   10000       0.82 ms  repeats=0
+  random    sa-naive n=   20000       1.80 ms  repeats=0
+  random    sa-naive n=   50000       4.90 ms  repeats=0
+  random    sa-naive n=  100000      10.39 ms  repeats=0
+  random    sa-naive n=  200000      21.97 ms  repeats=0
+  random    sa-naive n=  500000      60.73 ms  repeats=0
+  random    sa-naive n= 1000000     128.87 ms  repeats=0
+  random    sa       n=    1000       0.02 ms  repeats=0
+  random    sa       n=    2000       0.04 ms  repeats=0
+  random    sa       n=    5000       0.08 ms  repeats=0
+  random    sa       n=   10000       0.16 ms  repeats=0
+  random    sa       n=   20000       0.38 ms  repeats=0
+  random    sa       n=   50000       1.06 ms  repeats=0
+  random    sa       n=  100000       2.07 ms  repeats=0
+  random    sa       n=  200000       4.40 ms  repeats=0
+  random    sa       n=  500000      12.16 ms  repeats=0
+  random    sa       n= 1000000      36.15 ms  repeats=0
+  allsame   baseline n=    1000      12.36 ms  repeats=990
+  allsame   baseline n=    2000      88.68 ms  repeats=1990
+  allsame   baseline n=    5000    1294.94 ms  repeats=4990
+  allsame   baseline n=   10000   10289.78 ms  repeats=9990
+  allsame   baseline n=   20000 TIMEOUT
+  allsame   sa-naive n=    1000       0.05 ms  repeats=990
+  allsame   sa-naive n=    2000       0.14 ms  repeats=1990
+  allsame   sa-naive n=    5000       0.79 ms  repeats=4990
+  allsame   sa-naive n=   10000       2.84 ms  repeats=9990
+  allsame   sa-naive n=   20000      10.77 ms  repeats=19990
+  allsame   sa-naive n=   50000      58.59 ms  repeats=49990
+  allsame   sa-naive n=  100000     236.59 ms  repeats=99990
+  allsame   sa-naive n=  200000     988.63 ms  repeats=199990
+  allsame   sa-naive n=  500000    6121.60 ms  repeats=499990
+  allsame   sa-naive n= 1000000 TIMEOUT
+  allsame   sa       n=    1000       0.06 ms  repeats=990
+  allsame   sa       n=    2000       0.13 ms  repeats=1990
+  allsame   sa       n=    5000       0.35 ms  repeats=4990
+  allsame   sa       n=   10000       0.74 ms  repeats=9990
+  allsame   sa       n=   20000       1.54 ms  repeats=19990
+  allsame   sa       n=   50000       4.06 ms  repeats=49990
+  allsame   sa       n=  100000       8.20 ms  repeats=99990
+  allsame   sa       n=  200000      16.83 ms  repeats=199990
+  allsame   sa       n=  500000      44.65 ms  repeats=499990
+  allsame   sa       n= 1000000     123.47 ms  repeats=999990
+  fibonacci baseline n=    1000      17.81 ms  repeats=14
+  fibonacci baseline n=    2000      81.31 ms  repeats=17
+  fibonacci baseline n=    5000    1025.57 ms  repeats=22
+  fibonacci baseline n=   10000    9503.74 ms  repeats=22
+  fibonacci baseline n=   20000 TIMEOUT
+  fibonacci sa-naive n=    1000       0.13 ms  repeats=14
+  fibonacci sa-naive n=    2000       0.30 ms  repeats=17
+  fibonacci sa-naive n=    5000       1.05 ms  repeats=22
+  fibonacci sa-naive n=   10000       2.96 ms  repeats=22
+  fibonacci sa-naive n=   20000       9.02 ms  repeats=26
+  fibonacci sa-naive n=   50000      44.63 ms  repeats=29
+  fibonacci sa-naive n=  100000     158.52 ms  repeats=31
+  fibonacci sa-naive n=  200000     649.63 ms  repeats=30
+  fibonacci sa-naive n=  500000    4150.97 ms  repeats=36
+  fibonacci sa-naive n= 1000000 TIMEOUT
+  fibonacci sa       n=    1000       0.24 ms  repeats=14
+  fibonacci sa       n=    2000       0.31 ms  repeats=17
+  fibonacci sa       n=    5000       0.63 ms  repeats=22
+  fibonacci sa       n=   10000       1.11 ms  repeats=22
+  fibonacci sa       n=   20000       2.50 ms  repeats=26
+  fibonacci sa       n=   50000       7.39 ms  repeats=29
+  fibonacci sa       n=  100000      17.20 ms  repeats=31
+  fibonacci sa       n=  200000      32.42 ms  repeats=30
+  fibonacci sa       n=  500000      81.01 ms  repeats=36
+  fibonacci sa       n= 1000000     169.15 ms  repeats=38
+  fingerprint check: all approaches agree on 40 (dataset, n) points
+E2 minimum length sweep ...
+  L=  2 baseline    1515.32 ms repeats=27696
+  L=  2 sa-naive      13.10 ms repeats=27696
+  L=  2 sa             7.43 ms repeats=27696
+  L=  5 baseline    1304.65 ms repeats=25179
+  L=  5 sa-naive      13.46 ms repeats=25179
+  L=  5 sa             7.74 ms repeats=25179
+  L= 10 baseline    1183.99 ms repeats=9818
+  L= 10 sa-naive      11.50 ms repeats=9818
+  L= 10 sa             5.51 ms repeats=9818
+  L= 20 baseline    1167.37 ms repeats=424
+  L= 20 sa-naive      11.29 ms repeats=424
+  L= 20 sa             5.07 ms repeats=424
+  L= 40 baseline    1115.17 ms repeats=24
+  L= 40 sa-naive      10.84 ms repeats=24
+  L= 40 sa             4.96 ms repeats=24
+  L= 80 baseline     974.85 ms repeats=22
+  L= 80 sa-naive      10.87 ms repeats=22
+  L= 80 sa             4.87 ms repeats=22
+E3 queries ...
+  n=   10000 build=    0.26 ms  sa=   0.153 us  naive=      4.77 us  break-even=56.0 queries
+  n=   20000 build=    0.61 ms  sa=   0.168 us  naive=     10.32 us  break-even=59.7 queries
+  n=   50000 build=    1.82 ms  sa=   0.223 us  naive=     27.87 us  break-even=65.7 queries
+  n=  100000 build=    4.33 ms  sa=   0.269 us  naive=     57.60 us  break-even=75.5 queries
+  n=  200000 build=    9.41 ms  sa=   0.353 us  naive=    116.40 us  break-even=81.1 queries
+  n=  500000 build=   24.85 ms  sa=   0.395 us  naive=    292.80 us  break-even=85.0 queries
+  n= 1000000 build=   63.09 ms  sa=   0.477 us  naive=    662.82 us  break-even=95.2 queries
+done -> results/*.csv ; now run bench/plot.py

@@ -1,0 +1,124 @@
+=== sa data/hand/banana.txt
+i    SA   LCP   suffix
+0    5    0     a
+1    3    1     ana
+2    1    3     anana
+3    0    0     banana
+4    4    0     na
+5    2    2     nana
+
+=== sa data/hand/mississippi.txt
+i    SA   LCP   suffix
+0    10   0     i
+1    7    1     ippi
+2    4    1     issippi
+3    1    4     ississippi
+4    0    0     mississippi
+5    9    0     pi
+6    8    1     ppi
+7    6    0     sippi
+8    3    2     sissippi
+9    5    1     ssippi
+10   2    3     ssissippi
+
+=== find data/hand/banana.txt --min 1
+text length n = 6, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 2
+build 0.002166 ms, extract 0.000875 ms
+
+len    count    non-ovl  first@    phrase
+1      3        3        1         "a"
+3      2        1        1         "ana"
+
+longest repeated phrase: length 3 x2 "ana"
+
+=== find data/hand/mississippi.txt --min 1
+text length n = 11, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 4
+build 0.002542 ms, extract 0.000833 ms
+
+len    count    non-ovl  first@    phrase
+1      4        4        1         "i"
+1      4        4        2         "s"
+4      2        1        1         "issi"
+1      2        2        8         "p"
+
+longest repeated phrase: length 4 x2 "issi"
+
+=== find data/hand/aaaa.txt --min 1
+text length n = 4, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 3
+build 0.00225 ms, extract 0.000625 ms
+
+len    count    non-ovl  first@    phrase
+1      4        4        0         "a"
+2      3        2        0         "aa"
+3      2        1        0         "aaa"
+
+longest repeated phrase: length 3 x2 "aaa"
+
+=== find data/hand/abab.txt --min 1
+text length n = 4, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 1
+build 0.002083 ms, extract 0.000417 ms
+
+len    count    non-ovl  first@    phrase
+2      2        2        0         "ab"
+
+longest repeated phrase: length 2 x2 "ab"
+
+=== find data/hand/banana.txt --min 1 --right   (right-maximal = raw LCP intervals)
+text length n = 6, min length L = 1, algorithm = sa
+repeated phrases (right-maximal, length >= L): 3
+build 0.002375 ms, extract 0.000625 ms
+
+len    count    non-ovl  first@    phrase
+1      3        3        1         "a"
+3      2        1        1         "ana"
+2      2        2        2         "na"
+
+longest repeated phrase: length 3 x2 "ana"
+
+=== find data/hand/cat.txt --min 5
+text length n = 25, min length L = 5, algorithm = sa
+repeated phrases (maximal, length >= L): 1
+build 0.00275 ms, extract 0.000542 ms
+
+len    count    non-ovl  first@    phrase
+8      2        2        0         "the cat "
+
+longest repeated phrase: length 8 x2 "the cat "
+
+=== find data/hand/cat.txt --min 5 --right
+text length n = 25, min length L = 5, algorithm = sa
+repeated phrases (right-maximal, length >= L): 4
+build 0.002667 ms, extract 0.000833 ms
+
+len    count    non-ovl  first@    phrase
+8      2        2        0         "the cat "
+7      2        2        1         "he cat "
+6      2        2        2         "e cat "
+5      2        2        3         " cat "
+
+longest repeated phrase: length 8 x2 "the cat "
+
+=== find data/hand/empty.txt --min 1
+text length n = 0, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 0
+build 0.0015 ms, extract 4.1e-05 ms
+
+len    count    non-ovl  first@    phrase
+
+=== find data/hand/distinct.txt --min 1
+text length n = 6, min length L = 1, algorithm = sa
+repeated phrases (maximal, length >= L): 0
+build 0.001583 ms, extract 0.000167 ms
+
+len    count    non-ovl  first@    phrase
+
+=== count data/hand/aaaa.txt aa   (overlapping vs non-overlapping)
+pattern "aa": overlapping = 3, non-overlapping = 2, naive scan = 3
+
+=== find data/hand/banana.txt --min 0   (invalid input is rejected)
+error: --min must be >= 1
+exit code 1

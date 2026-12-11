@@ -1,0 +1,14 @@
+$ ./build/phrasefinder find data/generated/natural_100000.txt --min 30 --top 6
+text length n = 100000, min length L = 30, algorithm = sa
+repeated phrases (maximal, length >= L): 29
+build 7.47762 ms, extract 0.777417 ms
+
+len    count    non-ovl  first@    phrase
+247    4        4        27068     "Steron elvaal ri orce miusal mice ceisth inerelne thelrelo r..."
+209    4        4        60557     "Rasu rain onkais inthte kastst elerraka. Rain mice remi remi..."
+248    3        3        27067     " Steron elvaal ri orce miusal mice ceisth inerelne thelrelo ..."
+223    3        3        6087      " Potherka poisorri teka ceelis rain rialdira kacethdi onkais..."
+210    3        3        60556     " Rasu rain onkais inthte kastst elerraka. Rain mice remi rem..."
+134    3        3        87796     " Alstin oralel dicepore alva anst ravapo dicepore neva ka re..."
+
+longest repeated phrase: length 266 x2 "! Terestra onstsute stteloth ersu st cetedi ri remi el mist ..."

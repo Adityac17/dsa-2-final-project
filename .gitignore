@@ -1,0 +1,11 @@
+.venv/
+build/
+docs/
+slides/
+submission_build/
+Claude outputs/
+data/generated/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/

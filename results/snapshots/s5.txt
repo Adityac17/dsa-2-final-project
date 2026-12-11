@@ -1,0 +1,9 @@
+$ ./build/phrasefinder find data/hand/cat.txt --min 5
+text length n = 25, min length L = 5, algorithm = sa
+repeated phrases (maximal, length >= L): 1
+build 0.002792 ms, extract 0.000625 ms
+
+len    count    non-ovl  first@    phrase
+8      2        2        0         "the cat "
+
+longest repeated phrase: length 8 x2 "the cat "

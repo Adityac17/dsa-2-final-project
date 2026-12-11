@@ -1,0 +1,2 @@
+$ ./build/phrasefinder count data/hand/aaaa.txt aa
+pattern "aa": overlapping = 3, non-overlapping = 2, naive scan = 3

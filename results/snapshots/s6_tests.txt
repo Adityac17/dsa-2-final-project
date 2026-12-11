@@ -1,0 +1,10 @@
+$ make test
+[1] hand-worked examples
+[2] boundary / edge cases
+[3] adversarial inputs
+[4] randomised cross-validation vs oracle
+    315 random strings checked
+[5] queries and overlap counting
+    2000 random queries checked
+
+RESULT: 4847 checks passed, 0 failed

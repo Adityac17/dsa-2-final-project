@@ -1,0 +1,8 @@
+machine: arm64
+os: Darwin 27.0.0
+cpu: Apple M4
+memory_bytes: 17179869184
+compiler: Apple clang version 17.0.0 (clang-1700.3.19.1)
+flags: -std=c++17 -O2
+python: 3.14.10
+reps per point: 3 (median reported); timeout per run: 20.0s
